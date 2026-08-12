@@ -1,0 +1,415 @@
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: #ffffff;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* ================= NAVIGATION ================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+}
+
+.logo {
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #6c3bff;
+}
+
+
+/* ================= HOME ================= */
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 10%;
+    background: #f5f5f5;
+}
+
+.home-content {
+    max-width: 700px;
+}
+
+.home-content p {
+    margin: 15px 0;
+}
+
+.home-content h1 {
+    font-size: 50px;
+}
+
+.home-content h2 {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+
+/* ================= COMMON SECTION ================= */
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section > h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+
+/* ================= BUTTON ================= */
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #6c3bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about-content p {
+    margin: 15px 0;
+}
+
+
+/* ================= SKILLS ================= */
+
+.skills-container {
+    max-width: 900px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: #f5f5f5;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.skill-card h3 {
+    margin-bottom: 12px;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    height: 100%;
+    background: #6c3bff;
+}
+
+.html {
+    width: 90%;
+}
+
+.css {
+    width: 85%;
+}
+
+.javascript {
+    width: 75%;
+}
+
+.git {
+    width: 80%;
+}
+
+
+/* ================= PROJECTS ================= */
+
+.projects-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    padding: 25px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    margin: 10px 0;
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience-card {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.experience-card h3 {
+    margin-bottom: 5px;
+}
+
+.experience-card h4 {
+    margin-bottom: 5px;
+}
+
+.date {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* ================= RESUME ================= */
+
+.resume-section {
+    background: #f5f5f5;
+}
+
+.resume-section p {
+    margin: 15px 0;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-section {
+    background: #ffffff;
+}
+
+.contact-subtitle {
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: left;
+}
+
+
+/* Contact Information */
+
+.contact-info {
+    padding: 30px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.contact-info h3 {
+    margin-bottom: 15px;
+}
+
+.contact-details {
+    margin-top: 25px;
+    line-height: 2;
+}
+
+
+/* Social Links */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    background: #6c3bff;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.social-links a:hover {
+    opacity: 0.8;
+}
+
+
+/* Contact Form */
+
+#contactForm {
+    padding: 30px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #6c3bff;
+}
+
+.form-group small {
+    display: block;
+    color: red;
+    margin-top: 5px;
+}
+
+
+/* Submit Button */
+
+.submit-btn {
+    border: none;
+    padding: 12px 25px;
+    background: #6c3bff;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    opacity: 0.85;
+}
+
+#successMessage {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+}
